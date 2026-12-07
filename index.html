@@ -77,6 +77,14 @@
     Per usare gli Esercizi Spirituali serve JavaScript: attivalo nel browser e ricarica la pagina.
   </noscript>
 
+  <script>
+    // L'app vive su esercizi.regeomaria.net: l'eventuale indirizzo github.io
+    // (vecchio link, cache dei motori) porta sempre al dominio buono.
+    if (location.hostname.endsWith('github.io')) {
+      location.replace('https://esercizi.regeomaria.net/' + location.search + location.hash);
+    }
+  </script>
+
   <script src="flutter_bootstrap.js" async></script>
 
   <script>
